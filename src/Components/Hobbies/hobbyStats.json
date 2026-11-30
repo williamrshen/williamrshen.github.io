@@ -1,5 +1,5 @@
 {
-	"updatedAt": "2026-11-29T18:22:42.579Z",
+	"updatedAt": "2026-11-30T22:59:09.391Z",
 	"ids": {
 		"wca": "2016SHEN13",
 		"mcsr": "uselessleaf",
@@ -6567,38 +6567,42 @@
 				{
 					"label": "Nov 29, 2026",
 					"value": 20688
+				},
+				{
+					"label": "Nov 30, 2026",
+					"value": 20620
 				}
 			],
 			"stats": [
 				{
 					"label": "league rank",
 					"value": "U",
-					"detail": "#1,598 global · #96 Canada"
+					"detail": "#1,663 global · #98 Canada"
 				},
 				{
 					"label": "TR",
-					"value": "20688",
+					"value": "20620",
 					"detail": "best rank U"
 				},
 				{
 					"label": "APM / PPS / VS",
-					"value": "91.7 / 2.12 / 183.9",
+					"value": "90.9 / 2.13 / 182.9",
 					"detail": "last 10 games stats"
 				},
 				{
 					"label": "40L PB",
 					"value": "32.950s",
-					"detail": "#414 Canada · #6,588 global"
+					"detail": "#414 Canada · #6,591 global"
 				},
 				{
 					"label": "Blitz PB",
 					"value": "587,087",
-					"detail": "#147 Canada · #1,993 global"
+					"detail": "#147 Canada · #1,994 global"
 				},
 				{
 					"label": "win rate",
 					"value": "49.8%",
-					"detail": "3,433 / 6,888 games played · 873h time played"
+					"detail": "3,433 / 6,889 games played · 873h time played"
 				}
 			]
 		},
@@ -6938,7 +6942,7 @@
 				{
 					"label": "current elo",
 					"value": "1,140",
-					"detail": "rank #5,964"
+					"detail": "rank #5,957"
 				},
 				{
 					"label": "all-time best",
@@ -7093,12 +7097,12 @@
 				{
 					"label": "3×3 single",
 					"value": "8.15s",
-					"detail": "Canada #312 · World #9,062"
+					"detail": "Canada #312 · World #9,065"
 				},
 				{
 					"label": "3×3 average",
 					"value": "8.79s",
-					"detail": "Canada #145 · World #3,983"
+					"detail": "Canada #145 · World #3,984"
 				},
 				{
 					"label": "competitions",
