@@ -1,5 +1,5 @@
 {
-	"updatedAt": "2026-12-13T01:39:04.456Z",
+	"updatedAt": "2026-12-14T01:27:08.582Z",
 	"ids": {
 		"wca": "2016SHEN13",
 		"mcsr": "uselessleaf",
@@ -6605,7 +6605,7 @@
 				{
 					"label": "league rank",
 					"value": "U",
-					"detail": "#1,796 global · #112 Canada"
+					"detail": "#1,796 global · #111 Canada"
 				},
 				{
 					"label": "TR",
@@ -6620,12 +6620,12 @@
 				{
 					"label": "40L PB",
 					"value": "32.950s",
-					"detail": "#415 Canada · #6,639 global"
+					"detail": "#415 Canada · #6,641 global"
 				},
 				{
 					"label": "Blitz PB",
 					"value": "587,087",
-					"detail": "#145 Canada · #1,999 global"
+					"detail": "#145 Canada · #1,998 global"
 				},
 				{
 					"label": "win rate",
@@ -7030,7 +7030,7 @@
 				{
 					"label": "current elo",
 					"value": "1,211",
-					"detail": "rank #4,507"
+					"detail": "rank #4,533"
 				},
 				{
 					"label": "all-time best",
@@ -7190,7 +7190,7 @@
 				{
 					"label": "3×3 average",
 					"value": "8.79s",
-					"detail": "Canada #146 · World #4,007"
+					"detail": "Canada #146 · World #4,008"
 				},
 				{
 					"label": "competitions",
