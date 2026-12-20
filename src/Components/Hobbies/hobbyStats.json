@@ -1,5 +1,5 @@
 {
-	"updatedAt": "2026-12-19T15:15:19.491Z",
+	"updatedAt": "2026-12-20T15:28:42.587Z",
 	"ids": {
 		"wca": "2016SHEN13",
 		"mcsr": "uselessleaf",
@@ -6599,38 +6599,42 @@
 				{
 					"label": "Dec 2, 2026",
 					"value": 20508
+				},
+				{
+					"label": "Dec 20, 2026",
+					"value": 20386
 				}
 			],
 			"stats": [
 				{
 					"label": "league rank",
-					"value": "U",
-					"detail": "#1,809 global · #116 Canada"
+					"value": "SS",
+					"detail": "#1,866 global · #118 Canada"
 				},
 				{
 					"label": "TR",
-					"value": "20508",
+					"value": "20386",
 					"detail": "best rank U"
 				},
 				{
 					"label": "APM / PPS / VS",
-					"value": "83.9 / 2.06 / 172.4",
+					"value": "82.5 / 2.06 / 171.4",
 					"detail": "last 10 games stats"
 				},
 				{
 					"label": "40L PB",
 					"value": "32.950s",
-					"detail": "#417 Canada · #6,673 global"
+					"detail": "#417 Canada · #6,675 global"
 				},
 				{
 					"label": "Blitz PB",
 					"value": "587,087",
-					"detail": "#145 Canada · #2,004 global"
+					"detail": "#145 Canada · #2,003 global"
 				},
 				{
 					"label": "win rate",
 					"value": "49.8%",
-					"detail": "3,436 / 6,896 games played · 874h time played"
+					"detail": "3,436 / 6,897 games played · 876h time played"
 				}
 			]
 		},
@@ -7030,7 +7034,7 @@
 				{
 					"label": "current elo",
 					"value": "1,333",
-					"detail": "rank #2,601"
+					"detail": "rank #2,606"
 				},
 				{
 					"label": "all-time best",
