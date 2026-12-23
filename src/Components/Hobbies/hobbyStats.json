@@ -1,5 +1,5 @@
 {
-	"updatedAt": "2026-12-22T17:18:22.576Z",
+	"updatedAt": "2026-12-23T16:55:52.273Z",
 	"ids": {
 		"wca": "2016SHEN13",
 		"mcsr": "uselessleaf",
@@ -6663,38 +6663,58 @@
 				{
 					"label": "Dec 22, 2026",
 					"value": 20547
+				},
+				{
+					"label": "Dec 22, 2026",
+					"value": 20644
+				},
+				{
+					"label": "Dec 22, 2026",
+					"value": 20570
+				},
+				{
+					"label": "Dec 22, 2026",
+					"value": 20485
+				},
+				{
+					"label": "Dec 22, 2026",
+					"value": 20565
+				},
+				{
+					"label": "Dec 22, 2026",
+					"value": 20483
 				}
 			],
 			"stats": [
 				{
 					"label": "league rank",
-					"value": "U",
-					"detail": "#1,763 global · #115 Canada"
+					"value": "SS",
+					"detail": "#1,828 global · #117 Canada"
 				},
 				{
 					"label": "TR",
-					"value": "20547",
+					"value": "20483",
 					"detail": "best rank U"
 				},
 				{
 					"label": "APM / PPS / VS",
-					"value": "83.4 / 1.89 / 173.7",
+					"value": "88.2 / 2.06 / 180.0",
 					"detail": "last 10 games stats"
 				},
 				{
 					"label": "40L PB",
 					"value": "32.950s",
-					"detail": "#418 Canada · #6,680 global"
+					"detail": "#419 Canada · #6,683 global"
 				},
 				{
 					"label": "Blitz PB",
 					"value": "587,087",
-					"detail": "#145 Canada · #2,008 global"
+					"detail": "#145 Canada · #2,010 global"
 				},
 				{
 					"label": "win rate",
 					"value": "49.8%",
-					"detail": "3,444 / 6,912 games played · 879h time played"
+					"detail": "3,446 / 6,917 games played · 879h time played"
 				}
 			]
 		},
@@ -7093,8 +7113,8 @@
 			"stats": [
 				{
 					"label": "current elo",
-					"value": "1,328",
-					"detail": "rank #2,700"
+					"value": "1,307",
+					"detail": "rank #2,987"
 				},
 				{
 					"label": "all-time best",
@@ -7103,8 +7123,8 @@
 				},
 				{
 					"label": "ranked record",
-					"value": "409–373",
-					"detail": "52.3% win rate"
+					"value": "411–376",
+					"detail": "52.2% win rate"
 				}
 			]
 		},
@@ -7249,12 +7269,12 @@
 				{
 					"label": "3×3 single",
 					"value": "8.15s",
-					"detail": "Canada #314 · World #9,155"
+					"detail": "Canada #314 · World #9,157"
 				},
 				{
 					"label": "3×3 average",
 					"value": "8.79s",
-					"detail": "Canada #147 · World #4,024"
+					"detail": "Canada #147 · World #4,026"
 				},
 				{
 					"label": "competitions",
